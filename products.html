@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Reviews & Recommendations | MindfulMemento</title>
+    <meta name="description" content="MindfulMemento Certified product recommendations with images, ratings, and detailed reviews.">
+    <link rel="stylesheet" href="css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Product Recommendations</h1>
+            <p>Curated picks with honest pros, cons, and links to full editorial reviews.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="products-grid" id="products-grid"></div>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/products-page.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', () => ProductsPage.initList());</script>
+</body>
+</html>

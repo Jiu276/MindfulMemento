@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | MindfulMemento</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <section class="content-page">
+        <div class="container reveal">
+            <h1>Contact Us</h1>
+            <p>Questions about reviews, partnerships, or press? Send us a message—we typically respond within two business days.</p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:hello@mindfulmemento.com">hello@mindfulmemento.com</a></p>
+            <p><i class="fas fa-map-marker-alt"></i> New York, NY</p>
+
+            <form class="contact-form" id="contact-form">
+                <input type="text" name="name" placeholder="Your name" required>
+                <input type="email" name="email" placeholder="Email address" required>
+                <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+                <button type="submit" class="btn btn-gradient">Send Message</button>
+            </form>
+            <p id="form-status" style="margin-top:1rem;font-size:0.9rem;display:none;"></p>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+    <script src="js/utils.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        MindfulMementoApp.renderHeader('contact');
+        document.getElementById('contact-form')?.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const status = document.getElementById('form-status');
+          status.style.display = 'block';
+          status.style.color = '#22c55e';
+          status.textContent = 'Thank you! Your message has been received (demo).';
+          e.target.reset();
+        });
+      });
+    </script>
+</body>
+</html>

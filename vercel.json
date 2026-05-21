@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/article/:slug", "destination": "/article.html?slug=:slug" },
+    { "source": "/product/:slug", "destination": "/product.html?slug=:slug" }
+  ]
+}
